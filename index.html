@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tahsin Raihan Robbani</title>
   <meta name="description"
-    content="Portfolio of Tahsin Raihan Robbani — BRAC University CSE, Student Tutor, Neuro-Symbolic AI researcher.">
+    content="Portfolio of Tahsin Raihan Robbani — BRAC University CSE, Software Development Intern at Grameen Communications, Student Tutor, Neuro-Symbolic AI researcher.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@300..700&family=Inter:wght@300..700&display=swap"
     rel="stylesheet">
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js"></script>
 
   <style>
     :root {
@@ -330,9 +330,10 @@
       gap: 4px;
       padding: 8px;
       border-radius: 20px;
-      background: rgba(15, 23, 42, .75);
+      background: var(--glass-strong);
       backdrop-filter: blur(16px);
       border: 1px solid var(--line);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
     }
 
     .mobile-dock a {
@@ -1815,13 +1816,13 @@
 
         <h1>Tahsin Raihan<br><span class="grad">Robbani</span></h1>
         <p class="sub">I completed my undergraduate degree in Computer Science &amp; Engineering at BRAC University,
-          where I also served as a Student Tutor (ST) for undergraduate students. I bring a rigorous technical
+          where I also served as a Student Tutor (ST) for undergraduate students. Currently working as a Software Development Intern at Grameen Communications. I bring a rigorous technical
           foundation and a strong enthusiasm for research across AI systems, intelligent architectures, and
           interdisciplinary computing driven to engineer robust computational solutions that tackle complex, real-world
           challenges.</p>
         <div class="badge-row">
           <div class="badge badge-cgpa"><span class="lit"></span> CGPA 3.83 / 4.00</div>
-
+          <div class="badge"><span class="lit"></span> SWE Intern @ Grameen Communications</div>
         </div>
         <div class="cta-row">
           <a class="btn btn-primary" href="#research"><i data-lucide="cpu" style="width:15px;height:15px"></i> View
@@ -1861,6 +1862,7 @@
               <div class="t-date">SEP 2022 – SEP 2026</div>
               <h4>BRAC University, Dhaka</h4>
               <p>BSc in Computer Science and Engineering — <span class="cgpa-highlight">CGPA 3.83 / 4.00</span></p>
+              <p style="font-size:.78rem;color:var(--text-low);margin-top:4px;">Vice Chancellor’s &amp; Dean’s Honor Lists · 10-Semester Merit-Based Scholarship (139 Credits)</p>
             </div>
             <div class="t-item">
               <div class="t-date">2019 – 2021</div>
@@ -1980,10 +1982,52 @@
   <!-- STUDENT TUTOR SPOTLIGHT -->
   <section class="section" id="tutor">
     <div class="container">
-      <div class="eyebrow reveal">// Academic &amp; Teaching Experience</div>
-      <h2 class="reveal">Teaching &amp; Work Experience</h2>
-      <p class="lead reveal">Appointed by the Department of Computer Science and Engineering, BRAC University for two
-        consecutive terms (Spring 2026 &amp; Summer 2026).</p>
+      <div class="eyebrow reveal">// Work &amp; Teaching Experience</div>
+      <h2 class="reveal">Work &amp; Teaching Experience</h2>
+      <p class="lead reveal">Software development internship at Grameen Communications,
+        following two consecutive terms as a Student Tutor at BRAC University (Spring 2026 &amp; Summer 2026).</p>
+
+      <div class="st-spotlight reveal" style="margin-bottom:28px;">
+        <div class="st-left">
+
+          <h3>Software Development Intern</h3>
+          <div class="st-meta">
+            Grameen Communications <br>
+            Software Development &amp; Deployment<br>
+            Dhaka, Bangladesh
+          </div>
+          <div class="stat-grid">
+            <div class="stat">
+              <div class="num">SDLC</div>
+              <div class="lbl">Full-cycle dev &amp; deploy</div>
+            </div>
+            <div class="stat">
+              <div class="num">Dec 2026</div>
+              <div class="lbl">Start date</div>
+            </div>
+            <div class="stat">
+              <div class="num">SWE</div>
+              <div class="lbl">Software development</div>
+            </div>
+            <div class="stat">
+              <div class="num">Cross-team</div>
+              <div class="lbl">Dev &amp; deployment teams</div>
+            </div>
+          </div>
+        </div>
+        <div class="st-right">
+          <ul class="pedagogy-list">
+            <li><i data-lucide="check-circle-2"></i> Selected as a Software Development Intern at Grameen Communications, a
+              social business founded in 1997 to bring ICT solutions to underserved communities.</li>
+            <li><i data-lucide="check-circle-2"></i> Engage in day-to-day software development and deployment tasks under the
+              direct guidance of a Senior Software Engineer, with oversight from the Head of the Software Unit.</li>
+            <li><i data-lucide="check-circle-2"></i> Collaborate with the software development and deployment teams, gaining
+              exposure to multiple stages of the software project lifecycle.</li>
+            <li><i data-lucide="check-circle-2"></i> Apply technical skills to contribute to impactful ICT initiatives aligned
+              with the organization's social mission.</li>
+          </ul>
+        </div>
+      </div>
 
       <div class="st-spotlight reveal">
         <div class="st-left">
@@ -2120,7 +2164,7 @@
           <div class="contact-line">
             <span class="label">LOCATION</span>
             <span class="value-group">
-              <span class="value">Rampura, Dhaka-1219, Bangladesh</span>
+              <span class="value">Dhaka, Bangladesh</span>
               <span class="action-slot"></span>
             </span>
           </div>
@@ -2142,8 +2186,9 @@
           </div>
         </div>
         <div class="status-panel">
-          <div class="status-row"><span class="lit"></span> Research status: Active — Thesis in progress</div>
-          <div class="status-row"><span class="lit"></span> Tutorship: Live, Spring–Summer 2026</div>
+          <div class="status-row"><span class="lit"></span> Research status: Completed Thesis · IEEE ISBI Submission</div>
+          <div class="status-row"><span class="lit"></span> Internship: Grameen Communications, Dec 2026 – Mar 2027</div>
+          <div class="status-row"><span style="width:7px;height:7px;border-radius:50%;background:var(--text-low);flex-shrink:0;"></span> Tutorship: Completed, Spring–Summer 2026</div>
           <div class="status-row"><span class="lit"></span> Response time: within 24 hours</div>
           <a class="btn btn-primary" href="mailto:tahsinraihanrobbani@gmail.com"
             style="justify-content:center;margin-top:10px;"><i data-lucide="send" style="width:15px;height:15px"></i>
@@ -2230,7 +2275,7 @@
         repo: 'https://github.com/TahsinRaihan/oi-mama',
         thumb: './files/Thumbnails/oi-mama.png',
         full: 'Built and published a custom Banglish Domain-Specific Language live on PyPI, enabling code execution using everyday Bangladeshi slang. Designed a smart lexer and leveraged Python\'s AST engine to support OOP, async execution, and custom Banglish error reporting.',
-        demo: '$ pip install oi-mama\\n$ oi-mama run script.oim\\n> ভাই কোড চলতেছে... ✅ output: 42'
+        demo: '$ pip install oi-mama\n$ oi-mama run script.oim\n> ভাই কোড চলতেছে... ✅ output: 42'
       },
       {
         icon: 'hand', year: '2026', name: 'Gesture Board — Touchless Whiteboard', short: 'A low-latency, real-time collaborative whiteboard controlled entirely by hand gestures.',
@@ -2484,7 +2529,8 @@
       { label: 'Home', cat: 'Section', action: () => scrollTo('hero') },
       { label: 'Academic Background', cat: 'Section', action: () => scrollTo('academic') },
       { label: 'Research: Polyp Diagnosis', cat: 'Section', action: () => scrollTo('research') },
-      { label: 'Teaching & Work Experience', cat: 'Section', action: () => scrollTo('tutor') },
+      { label: 'Work & Teaching Experience', cat: 'Section', action: () => scrollTo('tutor') },
+      { label: 'Internship: Grameen Communications', cat: 'Experience', action: () => scrollTo('tutor') },
       { label: 'Research Interests', cat: 'Section', action: () => scrollTo('domains') },
       { label: 'Projects', cat: 'Section', action: () => scrollTo('projects') },
       { label: 'Contact', cat: 'Section', action: () => scrollTo('contact') },

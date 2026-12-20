@@ -680,7 +680,9 @@
       mask-composite: exclude;
       opacity: 0;
       transition: .3s;
+      pointer-events: none;
     }
+
 
     .card:hover::before {
       opacity: 1;
@@ -2292,9 +2294,10 @@
         full: 'Built a transfer-learning CNN pipeline on RNA-Seq / Genomic sequence datasets for multi-class cancer typology classification, achieving balanced precision across held-out test splits with systematic hyperparameter tuning'
       },
       {
-        icon: 'swords', year: '2023', name: 'Zombie Survival Game (OpenGL)', short: 'An OpenGL survival game engine with custom 2D/3D collision detection and pathfinding AI.',
+        icon: 'swords', year: '2023', name: 'Zombie Survival 3D', short: 'An OpenGL survival game engine with custom 2D/3D collision detection and pathfinding AI.',
         tags: ['Python', 'OpenGL', 'AI Pathfinding'],
         repo: 'https://github.com/TahsinRaihan/Zombie-Survival',
+        live: 'https://tahsinraihan.github.io/Zombie-Survival/',
         thumb: './files/Thumbnails/zombie-survival.png',
         full: 'Programmed an interactive survival game featuring custom 2D/3D collision detection, dynamic enemy pathfinding AI, and resource management systems built from scratch in OpenGL.'
       },
@@ -2335,9 +2338,13 @@
         el.style.display = 'none';
       }
 
-      // Direct destination logic: Universe opens live app, others open GitHub
-      const mainLink = (p.name.includes('Universe') && p.live) ? p.live : p.repo;
-      el.onclick = () => window.open(mainLink, '_blank', 'noopener');
+      // Card click and Source Code always open GitHub
+      const isZombie = p.name.includes('Zombie Survival') && p.live;
+      const isUniverse = p.name.includes('Universe') && p.live;
+      el.onclick = (event) => {
+        if (event.target.closest('.proj-actions')) return;
+        window.open(p.repo, '_blank', 'noopener');
+      };
 
       el.innerHTML = `
     <div class="proj-thumb-frame">
@@ -2351,13 +2358,21 @@
     <p>${p.short}</p>
     <div class="tag-row">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
     <div class="proj-actions">
-      <a class="proj-btn" href="${mainLink}" target="_blank" rel="noopener" onclick="event.stopPropagation();">
-        <i data-lucide="${(p.name.includes('Universe') && p.live) ? 'external-link' : 'github'}" style="width:13px;height:13px"></i>
-        ${(p.name.includes('Universe') && p.live) ? 'Live App ↗' : 'Source Code'}
+      <a class="proj-btn" href="${p.repo}" target="_blank" rel="noopener" onclick="event.stopPropagation();">
+        <i data-lucide="github" style="width:13px;height:13px"></i>
+        Source Code
       </a>
-      <button class="proj-btn proj-btn-ghost" onclick="event.stopPropagation(); openModal('project', ${i});">
-        Expand Dossier <i data-lucide="arrow-up-right" style="width:13px;height:13px"></i>
-      </button>
+      ${isZombie
+        ? `<a class="proj-btn proj-btn-ghost" href="${p.live}" target="_blank" rel="noopener" onclick="event.stopPropagation();">
+            Play Game <i data-lucide="play" style="width:13px;height:13px"></i>
+          </a>`
+        : isUniverse
+          ? `<a class="proj-btn proj-btn-ghost" href="${p.live}" target="_blank" rel="noopener" onclick="event.stopPropagation();">
+              Live App <i data-lucide="external-link" style="width:13px;height:13px"></i>
+            </a>`
+          : `<button class="proj-btn proj-btn-ghost" onclick="event.stopPropagation(); openModal('project', ${i});">
+              Expand Dossier <i data-lucide="arrow-up-right" style="width:13px;height:13px"></i>
+            </button>`}
     </div>
   `;
       bento.appendChild(el);
